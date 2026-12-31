@@ -290,6 +290,10 @@ Piata časť zákona upravuje záverečnú fázu výkonu trestu — prepustenie 
 
 Siedma časť zákona upravuje mechanizmy externého dozoru a kontroly nad výkonom trestu, ktoré majú zabezpečiť zákonnosť a riadny priebeh väznenia. Úvodné ustanovenie § 96 zakotvuje prokurátorský dozor nad zachovávaním zákonnosti v ústave, pričom konkrétny rozsah a spôsob výkonu tohto dozoru zákon neupravuje sám, ale odkazuje na osobitný predpis, ktorým je predovšetkým zákon o prokuratúre upravujúci všeobecnú pôsobnosť prokuratúry vo veciach výkonu trestu odňatia slobody a väzby. Prokurátorský dozor v tejto oblasti tradične zahŕňa oprávnenia navštevovať ústavy, nazerať do dokumentácie, preverovať zákonnosť rozhodnutí vydávaných v konaniach podľa ôsmej časti zákona (napríklad v disciplinárnych konaniach), ako aj prijímať a vybavovať podnety a sťažnosti odsúdených. Zaradenie tohto ustanovenia hneď na začiatok časti venovanej dozoru a kontrole zdôrazňuje jeho význam ako primárneho, systémového nástroja externej kontroly zákonnosti, odlišného od vnútornej kontrolnej činnosti zboru a od ostatných foriem kontroly upravených v nasledujúcom § 97.
 
+**Dozor v súvislosti s disciplinárnym konaním.** Krajský súd spojil dozor prokurátora v ústave s preverovaním sťažností na postup príslušníkov pri výkone trestu. Pri námietke týkajúcej sa právnej pomoci v disciplinárnom konaní preto vec po zastavení konania určil na postúpenie prokuratúre.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 6. 9. 2016, [11S/123/2016](https://obcan.justice.sk/content/public/item/c3f3fae7-f4e7-404c-b023-32ee61967d6e), ECLI:SK:KSTN:2016:3016200393.1.*
+
 ### § 97
 
 **Doslovné znenie:**
